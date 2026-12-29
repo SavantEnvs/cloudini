@@ -1,0 +1,31 @@
+version: 6
+width: 24
+height: 16
+point_step: 26
+encoding_opt: LOSSY
+compression_opt: ZSTD
+fields:
+  - name: x
+    offset: 0
+    type: FLOAT32
+    resolution: 0.01
+  - name: y
+    offset: 4
+    type: FLOAT32
+    resolution: 0.01
+  - name: z
+    offset: 8
+    type: FLOAT32
+    resolution: 0.01
+  - name: intensity
+    offset: 12
+    type: FLOAT32
+    resolution: 0.1
+  - name: ring
+    offset: 16
+    type: UINT16
+    resolution: null
+  - name: stamp
+    offset: 18
+    type: FLOAT64
+    resolution: null
